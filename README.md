@@ -20,8 +20,8 @@ Segmentação de 4.338 clientes. Só 11% deles trazem 49% da receita, e 561 que 
 Comparação de receita, dívida, patrimônio e salários, com números publicados pelos próprios clubes.
 `Python` `Pandas` `Matplotlib`
 
-### [Porto Dashboard](https://github.com/GHSMoura/Porto-Dashboard)
-Mapas interativos da cidade do Porto. [Abrir o dashboard](https://ghsmoura.github.io/Porto-Dashboard/)
+### [Porto Dashboard](https://ghsmoura.github.io/Porto-Dashboard/)
+Mapas interativos da cidade do Porto. [Ver o código](https://github.com/GHSMoura/Porto-Dashboard)
 `Python` `Folium` `HTML`
 
 ## Ferramentas
