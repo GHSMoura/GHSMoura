@@ -1,76 +1,37 @@
-# Transformando dados em decisões inteligentes. Por Gustavo Moura!
+# Olá, eu sou o Gustavo Moura
 
-🎓 Bootcamp de Análise de Dados na TripleTen Brasil (2024 - 2025)  
-🎓 Mestre em Gestão Desportiva pela Universidade do Porto (2019 - 2021)  
-🎓 Master of Business Administration (MBA) em Administração/Gestão Esportiva pela Trevisan Escola de Negócios (2014 - 2016)  
+Analista de dados no Porto, Portugal. Uso Python, SQL, Power BI e Tableau para transformar trabalho manual em dados organizados e conferidos.
 
- **Profissional da área de Dados**, com experiência em:  
-- Manipulação e análise de dados usando **Python, Pandas e NumPy**  
-- Estatística aplicada para extração de insights relevantes  
-- Modelagem preditiva e storytelling baseado em dados  
-- Business Intelligence para suporte à tomada de decisão estratégica  
-- Coleta e gerenciamento de dados com **SQL**  
+Antes dos dados, coordenei programas esportivos no Brasil por vários anos. Por isso, gosto especialmente de projetos que juntam **esporte, finanças e dados**.
 
- Sou motivado por encontrar soluções inovadoras e aplicar **dados** como base para melhorias operacionais e estratégicas.
-
----
+**Procuro uma vaga de Analista de Dados no Porto, presencial, híbrida ou remota.** [Fale comigo no LinkedIn](https://www.linkedin.com/in/mourahsgustavo/)
 
 ## Projetos em destaque
 
-### [Fraude em Cartões de Crédito](https://github.com/GHSMoura/Fraude-em-cartoes-de-credito-)
-- **Técnicas:** Random Forest, XGBoost, Redes Neurais, modelo híbrido, SMOTE  
-- **Impacto:** Detecção precisa de fraudes em transações financeiras  
-- **Resultados:** Validação cruzada e métricas de recall/precisão robustas  
+### [Flamengo: a virada financeira de 2020 a 2023](https://github.com/GHSMoura/Analise_Flamengo_20-23)
+Análise das demonstrações financeiras do clube. A receita mais que dobrou, de R$ 644 milhões para R$ 1,32 bilhão, e a margem operacional foi de -10% para 22%.
+`Python` `Pandas` `Matplotlib`
 
-### [E-Commerce – Comportamento de Clientes](https://github.com/GHSMoura/E-Commerce-)
-- **Técnicas:** RFM, análise estatística, Pandas, Seaborn, Matplotlib  
-- **Impacto:** Identificação de padrões de compra e segmentação de clientes  
-- **Resultados:** Insights aplicáveis para campanhas de marketing e aumento de receita  
+### [E-commerce: quais clientes sustentam a receita](https://github.com/GHSMoura/E-Commerce-)
+Segmentação de 4.338 clientes. Só 11% deles trazem 49% da receita, e 561 que compravam com frequência estão se afastando.
+`Python` `Pandas` `RFM` `Teste de hipóteses`
 
-### [Novo Sistema Online – Teste A/B](https://github.com/GHSMoura/Novo_Sistema_Online)
-- **Técnicas:** Teste Z, análise de funil, Pandas, NumPy, Matplotlib  
-- **Impacto:** Avaliação de estratégias de marketing sobre conversão e receita  
-- **Resultados:** Métricas claras para tomada de decisão baseada em dados  
+### [Real Madrid x Barcelona: quem tem as contas mais sólidas](https://github.com/GHSMoura/Analise_RealMadrid_Barcelona)
+Comparação de receita, dívida, patrimônio e salários, com números publicados pelos próprios clubes.
+`Python` `Pandas` `Matplotlib`
 
 ### [Porto Dashboard](https://github.com/GHSMoura/Porto-Dashboard)
-- **Técnicas:** HTML, CSS, JavaScript, Leaflet.js  
-- **Impacto:** Visualização interativa de dados urbanos e demográficos  
-- **Resultados:** Dashboard acessível, intuitivo e de fácil interpretação  
+Mapas interativos da cidade do Porto. [Abrir o dashboard](https://ghsmoura.github.io/Porto-Dashboard/)
+`Python` `Folium` `HTML`
 
- **[Clique aqui para ver todos os outros projetos](https://github.com/GHSMoura?tab=repositories)**
+## Ferramentas
 
----
+Python (Pandas, Matplotlib, Seaborn), SQL, Power BI, Tableau e Excel.
 
-## Ferramentas e Tecnologias
+## Formação
 
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-<img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" width="40" height="40"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Tableau_Logo.png" alt="Tableau" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL / MySQL" width="40" height="40"/>
-</p>
+- Bootcamp de Análise de Dados, TripleTen (2024 a 2025)
+- Mestrado em Gestão Desportiva, Universidade do Porto (2019 a 2021)
+- MBA em Gestão Esportiva, Trevisan Escola de Negócios (2014 a 2016)
 
-## Habilidades  
-- **Automação de processos repetitivos**  
-- **Business Intelligence** para suporte à tomada de decisão  
-- **Análise estatística avançada**  
-- Criação de relatórios e dashboards impactantes  
-- Melhoria contínua e estratégia de dados  
-- **Storytelling com dados** para apresentações claras e eficazes  
-- Modelagem preditiva baseada em dados históricos  
-
----
-
-## Contatos  
-
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mourahsgustavo/)  
-[![E-mail Badge](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guga.h.s.moura@gmail.com)  
-[![GitHub Badge](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GMouraBFR)  
-[![Portfólio Badge](https://img.shields.io/badge/Portf%C3%B3lio-4CAF50?style=for-the-badge&logo=notion&logoColor=white)](https://goldenrod-clam-1b4.notion.site/Portf-lio-do-Gustavo-Moura-190d13cdb33080c49515dc9ea8f00c15)
-
-
-
-
-
-
-
+[Portfólio no Notion](https://goldenrod-clam-1b4.notion.site/Portf-lio-do-Gustavo-Moura-190d13cdb33080c49515dc9ea8f00c15)
